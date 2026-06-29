@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="api-schema-evolution-doctor social preview">
+  <rect width="1280" height="640" fill="#4a044e"/>
+  <rect x="66" y="86" width="1148" height="468" rx="36" fill="#020617" stroke="#f0abfc" stroke-width="4"/>
+  <text x="110" y="210" fill="#fdf4ff" font-family="ui-monospace, Menlo, monospace" font-size="52" font-weight="700">api-schema-evolution-doctor</text>
+  <text x="110" y="295" fill="#f5d0fe" font-family="system-ui" font-size="34">Make API schema changes safe for clients.</text>
+  <text x="110" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">compatibility • enums • deprecation • migration</text>
+  <rect x="110" y="430" width="600" height="62" rx="14" fill="#f0abfc"/>
+  <text x="135" y="471" fill="#4a044e" font-family="ui-monospace, Menlo, monospace" font-size="27" font-weight="700">npx api-schema-evolution-doctor</text>
+</svg>

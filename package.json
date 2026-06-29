@@ -1,0 +1,21 @@
+{
+  "name": "api-schema-evolution-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API schema evolution and compatibility documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-schema-evolution-doctor": "bin/api-schema-evolution-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-schema-evolution-doctor.js examples/good.md --min-score 85 && node bin/api-schema-evolution-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "schema", "compatibility", "versioning", "migration", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-schema-evolution-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-schema-evolution-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-schema-evolution-doctor#readme"
+}
